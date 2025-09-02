@@ -1,0 +1,60 @@
+*{
+    transition: 0.7s;
+}
+.orangered{
+    color: orangered;
+}
+.orangered-btn{
+    background-color: orangered;
+    color: white;
+}
+
+#navbar a{
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#navbar a:hover{
+    color: rgb(255, 176, 148);
+}
+#navbar a.active{
+    color: orangered;
+}
+
+.mobile-nav-bg{
+    background-color: rgba(56, 56, 56, 0.76);
+}
+/* carousel */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6); 
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.carousel-fixed-img {
+  width: 100%;
+  height: 250px;       
+  object-fit: cover;
+}
+
+/* category button */
+
+.category-btn{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.category-btn.active{
+    transform: scale(1.1);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    background-color: #f8f8f8;
+}
+.hide-scrollbar{
+    scrollbar-width: none;
+}
+
